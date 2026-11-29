@@ -35,6 +35,8 @@ class PowerSet : public HashTable<T> {
   virtual bool Equals(PowerSet<T> set2) = 0;
 
   // запросы статусов (возможные значения статусов)
+
+  // отсутствуют
 };
 
 #endif
